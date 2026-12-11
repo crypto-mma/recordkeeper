@@ -1,13 +1,12 @@
-# Recordkeeper digest: 2026-12-11T16:40:43Z (Base block 69,084,339)
+# Recordkeeper digest: 2026-12-11T19:32:26Z (Base block 69,135,855)
 
-81 corporate actions tracked: 17 applied, 64 open on 64 tokens, 0 scheduled onchain, 0 matured without issuer confirmation, 7 stale (> 43.6 days).
-Notice → ratio change so far: median 14.5 days, max 44.7 days.
+81 corporate actions tracked: 18 applied, 63 open on 63 tokens, 0 scheduled onchain, 0 matured without issuer confirmation, 4 stale (> 47.2 days).
+Notice → ratio change so far: median 15.7 days, max 44.7 days.
 
 ## Your holdings (0 alerts)
 
 - Nothing changed for your holdings.
 
-## Everything else (2 alerts)
+## Everything else (1 alerts)
 
-- stale_notice BXc Cash Dividend
-- stale_notice BALLc Cash Dividend
+- applied YUMc Cash Dividend
