@@ -44,3 +44,4 @@
 {"kind": "stale_notice", "at": "2026-12-15T16:46:09Z", "symbol": "ULc", "token": "0xb200000000000000000000349ef3aa93a0897476", "action_id": "f0a1e377-0867-4396-ae2d-9212154a25c9", "description": "Cash Dividend", "action_items": []}
 {"kind": "stale_notice", "at": "2026-12-15T16:46:09Z", "symbol": "BXc", "token": "0xb200000000000000000000645c1ec509e4261682", "action_id": "23a7d911-defc-4b25-96c4-e9f03b611da7", "description": "Cash Dividend", "action_items": []}
 {"kind": "stale_notice", "at": "2026-12-15T16:46:09Z", "symbol": "GSc", "token": "0xb200000000000000000000a82a0c88dd258ed141", "action_id": "a558eba1-491f-41ec-a4df-a5f6cd1b8e7d", "description": "Cash Dividend", "action_items": []}
+{"kind": "applied", "at": "2026-12-15T19:33:18Z", "symbol": "WENc", "token": "0xb20000000000000000000044e3cd7a0e1028e57a", "action_id": "7439ba61-cf3c-4d27-8f7d-3b9b180c064f", "description": "Cash Dividend", "action_items": []}
