@@ -1,4 +1,4 @@
-# Recordkeeper digest: 2026-12-17T07:04:32Z (Base block 71,503,485)
+# Recordkeeper digest: 2026-12-17T09:54:19Z (Base block 71,554,418)
 
 105 corporate actions tracked: 25 applied, 80 open on 79 tokens, 0 scheduled onchain, 0 matured without issuer confirmation, 5 stale (> 50.8 days).
 Notice → ratio change so far: median 16.9 days, max 47.6 days.
@@ -7,6 +7,5 @@ Notice → ratio change so far: median 16.9 days, max 47.6 days.
 
 - Nothing changed for your holdings.
 
-## Everything else (1 alerts)
+## Everything else (0 alerts)
 
-- new_notice SKYDc Cash Dividend
