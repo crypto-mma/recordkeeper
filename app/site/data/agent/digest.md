@@ -1,4 +1,4 @@
-# Recordkeeper digest: 2026-12-18T09:54:06Z (Base block 71,986,354)
+# Recordkeeper digest: 2026-12-18T12:58:50Z (Base block 72,041,773)
 
 82 corporate actions tracked: 28 applied, 54 open on 54 tokens, 0 scheduled onchain, 0 matured without issuer confirmation, 1 stale (> 53.2 days).
 Notice → ratio change so far: median 17.7 days, max 54.7 days.
@@ -7,6 +7,5 @@ Notice → ratio change so far: median 17.7 days, max 54.7 days.
 
 - Nothing changed for your holdings.
 
-## Everything else (1 alerts)
+## Everything else (0 alerts)
 
-- new_notice TLTc Cash Dividend
