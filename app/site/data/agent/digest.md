@@ -1,4 +1,4 @@
-# Recordkeeper digest: 2026-12-21T18:55:47Z (Base block 73,444,860)
+# Recordkeeper digest: 2026-12-21T21:48:31Z (Base block 73,496,679)
 
 80 corporate actions tracked: 30 applied, 50 open on 50 tokens, 0 scheduled onchain, 0 matured without issuer confirmation, 1 stale (> 58.4 days).
 Notice → ratio change so far: median 19.5 days, max 54.7 days.
@@ -7,7 +7,5 @@ Notice → ratio change so far: median 19.5 days, max 54.7 days.
 
 - Nothing changed for your holdings.
 
-## Everything else (2 alerts)
+## Everything else (0 alerts)
 
-- applied ULc Cash Dividend
-- new_notice DRIc Cash Dividend
