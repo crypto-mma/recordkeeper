@@ -1,11 +1,12 @@
-# Recordkeeper digest: 2026-12-23T07:12:02Z (Base block 74,097,734)
+# Recordkeeper digest: 2026-12-23T09:55:44Z (Base block 74,146,842)
 
-80 corporate actions tracked: 33 applied, 47 open on 47 tokens, 0 scheduled onchain, 0 matured without issuer confirmation, 0 stale (> 61.2 days).
+80 corporate actions tracked: 33 applied, 47 open on 47 tokens, 0 scheduled onchain, 0 matured without issuer confirmation, 1 stale (> 61.2 days).
 Notice → ratio change so far: median 20.4 days, max 54.7 days.
 
 ## Your holdings (0 alerts)
 
 - Nothing changed for your holdings.
 
-## Everything else (0 alerts)
+## Everything else (1 alerts)
 
+- stale_notice CMCSAc Cash Dividend
