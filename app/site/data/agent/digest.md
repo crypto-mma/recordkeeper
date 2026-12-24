@@ -1,4 +1,4 @@
-# Recordkeeper digest: 2026-12-24T01:08:24Z (Base block 74,420,644)
+# Recordkeeper digest: 2026-12-24T03:56:52Z (Base block 74,471,186)
 
 80 corporate actions tracked: 37 applied, 43 open on 43 tokens, 0 scheduled onchain, 0 matured without issuer confirmation, 0 stale (> 65.2 days).
 Notice → ratio change so far: median 21.7 days, max 54.7 days.
